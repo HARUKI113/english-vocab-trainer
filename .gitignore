@@ -1,3 +1,4 @@
 tmp/
 .agents/
 .codex/
+.DS_Store

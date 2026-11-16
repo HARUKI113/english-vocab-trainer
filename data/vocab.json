@@ -3824,6 +3824,962 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kouki-5",
+      "title": "R8(AZ1)_COSET2600 単語テスト［2001番～2050番］（後期中間）",
+      "questions": [
+        {
+          "id": "kouki5-q001",
+          "number": 1,
+          "answer_language": "en",
+          "prompt_en": "The researchers ( ) a new theory.",
+          "prompt_ja": "その研究者たちは新しい理論を提唱した。",
+          "choices": [
+            "admit",
+            "advent",
+            "admire",
+            "advocate"
+          ],
+          "answer": "advocate",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q002",
+          "number": 2,
+          "answer_language": "en",
+          "prompt_en": "The engineer ( ) the importance of maintenence.",
+          "prompt_ja": "その技術者はメンテナンスの大切さを強調した。",
+          "choices": [
+            "emit",
+            "emphasize",
+            "enhance",
+            "ensure"
+          ],
+          "answer": "emphasize",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q003",
+          "number": 3,
+          "answer_language": "en",
+          "prompt_en": "Artificial intelligence still cannot ( ) natural languages perfectly.",
+          "prompt_ja": "人工知能はまだ自然言語を完全には翻訳できない。",
+          "choices": [
+            "translate",
+            "transport",
+            "transform",
+            "transparent"
+          ],
+          "answer": "translate",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q004",
+          "number": 4,
+          "answer_language": "en",
+          "prompt_en": "It was the car engineers' dream to ( ) the 50-year-old classic car.",
+          "prompt_ja": "その５０年前の名車を復元することは、自動車エンジニアたちの夢だった。",
+          "choices": [
+            "rescue",
+            "resume",
+            "resist",
+            "restore"
+          ],
+          "answer": "restore",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q005",
+          "number": 5,
+          "answer_language": "en",
+          "prompt_en": "The abandoned dog was ( ) from hunger and cold.",
+          "prompt_ja": "その捨て犬は上戸寒さで震えていた。",
+          "choices": [
+            "disrupting",
+            "urging",
+            "trembling",
+            "advocating"
+          ],
+          "answer": "trembling",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q006",
+          "number": 6,
+          "answer_language": "en",
+          "prompt_en": "The leader of an army must have a ( ) sense of what is happening around him.",
+          "prompt_ja": "軍隊のリーダーには、周りで何が起こっているかを察知する鋭い感覚が必要だ。",
+          "choices": [
+            "dull",
+            "keen",
+            "confident",
+            "conscious"
+          ],
+          "answer": "keen",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q007",
+          "number": 7,
+          "answer_language": "en",
+          "prompt_en": "I am ( ) that I will succeed in my new business.",
+          "prompt_ja": "私は新しい事業を成功させる自信がある。",
+          "choices": [
+            "dull",
+            "confident",
+            "keen",
+            "conscious"
+          ],
+          "answer": "confident",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q008",
+          "number": 8,
+          "answer_language": "en",
+          "prompt_en": "There were many ( ) plants in the greenhouse.",
+          "prompt_ja": "温室にはたくさんの外来植物があった。",
+          "choices": [
+            "tropical",
+            "exotic",
+            "terrestrial",
+            "unknown"
+          ],
+          "answer": "exotic",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q009",
+          "number": 9,
+          "answer_language": "en",
+          "prompt_en": "The ( ) cause of his disease is considered to be smoking.",
+          "prompt_ja": "彼の病気の第一の原因は喫煙だと思われる。",
+          "choices": [
+            "elementary",
+            "primary",
+            "grand",
+            "subsequent"
+          ],
+          "answer": "primary",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q010",
+          "number": 10,
+          "answer_language": "en",
+          "prompt_en": "If you feel an earthquake, you must be careful of a ( ) tsunami.",
+          "prompt_ja": "地震を感じたら、その後に起こる津波に注意しなければならない。",
+          "choices": [
+            "secondary",
+            "exterior",
+            "routine",
+            "subsequent"
+          ],
+          "answer": "subsequent",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q011",
+          "number": 11,
+          "answer_language": "en",
+          "prompt_en": "He advocated a ( ) project to restore the ancient city.",
+          "prompt_ja": "彼はその古代都市を復元するという壮大な計画を提唱した。",
+          "choices": [
+            "grand",
+            "relavant",
+            "objective",
+            "comprehensive"
+          ],
+          "answer": "grand",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q012",
+          "number": 12,
+          "answer_language": "en",
+          "prompt_en": "A ( ) of gasoline can cause a crisis.",
+          "prompt_ja": "ガソリン不足は危機的状況を引き起こす可能性がある。",
+          "choices": [
+            "shore",
+            "sewage",
+            "shortage",
+            "sequence"
+          ],
+          "answer": "shortage",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q013",
+          "number": 13,
+          "answer_language": "en",
+          "prompt_en": "The ( ) from the volcanic eruption carried rocks several kilometers away.",
+          "prompt_ja": "その火山噴火の突風で数キロ先まで岩石が飛んだ。",
+          "choices": [
+            "blast",
+            "stroke",
+            "furnace",
+            "flaw"
+          ],
+          "answer": "blast",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q014",
+          "number": 14,
+          "answer_language": "en",
+          "prompt_en": "( ) is liquid waste flowing through the sewer.",
+          "prompt_ja": "下水とは下水道を流れる廃水のことである。",
+          "choices": [
+            "synthesis",
+            "sewage",
+            "reward",
+            "flaw"
+          ],
+          "answer": "sewage",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q015",
+          "number": 15,
+          "answer_language": "en",
+          "prompt_en": "He dragged the contract out of a ( ) of papers.",
+          "prompt_ja": "彼は積み重ねた書類の中から契約書を引っ張り出した。",
+          "choices": [
+            "plot",
+            "pole",
+            "pill",
+            "pile"
+          ],
+          "answer": "pile",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q016",
+          "number": 16,
+          "answer_language": "en",
+          "prompt_en": "The concrete wall was broken by the first ( ) of his hammer.",
+          "prompt_ja": "そのコンクリート壁は、彼のハンマーの最初の一撃で壊れた。",
+          "choices": [
+            "static",
+            "strain",
+            "stroke",
+            "stack"
+          ],
+          "answer": "stroke",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q017",
+          "number": 17,
+          "answer_language": "en",
+          "prompt_en": "An ( ) attack makes it difficult for the patient to breathe.",
+          "prompt_ja": "ぜんそくの発作によって患者は呼吸がしづらくなる。",
+          "choices": [
+            "cholesterol",
+            "cancer",
+            "allergy",
+            "asthma"
+          ],
+          "answer": "asthma",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q018",
+          "number": 18,
+          "answer_language": "en",
+          "prompt_en": "The Japanese ( ) of the American president is the prime minister.",
+          "prompt_ja": "アメリカ大統領に相当する日本の役職は総理大臣である。",
+          "choices": [
+            "counterpart",
+            "compost",
+            "consumption",
+            "content"
+          ],
+          "answer": "counterpart",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q019",
+          "number": 19,
+          "answer_language": "en",
+          "prompt_en": "Chemical experiments are so much ( ) for me.",
+          "prompt_ja": "私は化学の実験がとても楽しい。",
+          "choices": [
+            "reward",
+            "flaw",
+            "fun",
+            "stroke"
+          ],
+          "answer": "fun",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q020",
+          "number": 20,
+          "answer_language": "en",
+          "prompt_en": "The ( ) axis in the chart represents the distance the object traveled.",
+          "prompt_ja": "図の縦軸は物体が移動した距離を表す。",
+          "choices": [
+            "consistent",
+            "vertical",
+            "horizontal",
+            "steady"
+          ],
+          "answer": "vertical",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q021",
+          "number": 21,
+          "answer_language": "en",
+          "prompt_en": "The result of this experiment is ( ) with the theory that he proposed.",
+          "prompt_ja": "この実験の結果は彼が提唱した理論と一致している。",
+          "choices": [
+            "steady",
+            "accurate",
+            "distinct",
+            "consistent"
+          ],
+          "answer": "consistent",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q022",
+          "number": 22,
+          "answer_language": "en",
+          "prompt_en": "Accurate and ( ) control of temperature is necessary in this experiment.",
+          "prompt_ja": "この実験では正確で安定した温度管理が必要である。",
+          "choices": [
+            "extraordinary",
+            "distinct",
+            "steady",
+            "consistent"
+          ],
+          "answer": "steady",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q023",
+          "number": 23,
+          "answer_language": "en",
+          "prompt_en": "Carbon is one of the ( ) components of organic compounds.",
+          "prompt_ja": "炭素は有機化合物のなかでも主要な成分の一つである。",
+          "choices": [
+            "extraordinary",
+            "passive",
+            "unexpected",
+            "principal"
+          ],
+          "answer": "principal",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q024",
+          "number": 24,
+          "answer_language": "en",
+          "prompt_en": "She resolved the technical problem in an ( ) way.",
+          "prompt_ja": "彼女は意外なやり方でその技術的な問題を解決した。",
+          "choices": [
+            "ultimate",
+            "underneath",
+            "unexpected",
+            "underestimate"
+          ],
+          "answer": "unexpected",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q025",
+          "number": 25,
+          "answer_language": "en",
+          "prompt_en": "The tower is ( ) 10 degrees from the vertical.",
+          "prompt_ja": "その塔は垂直位置から10度傾いている。",
+          "choices": [
+            "attributing",
+            "inspiring",
+            "penetrating",
+            "leaning"
+          ],
+          "answer": "leaning",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q026",
+          "number": 26,
+          "answer_language": "ja",
+          "prompt_en": "The children tried to assemble the machine.",
+          "prompt_ja": "子供たちが機械の ( ) に挑戦した。",
+          "choices": [
+            "設計",
+            "修理",
+            "改造",
+            "組立"
+          ],
+          "answer": "組立",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q027",
+          "number": 27,
+          "answer_language": "ja",
+          "prompt_en": "Ants can drag an object fifty times heavier than their weight.",
+          "prompt_ja": "アリは自分の体重の50倍の重さの物を ( ) ことができる。",
+          "choices": [
+            "倒す",
+            "食べる",
+            "持ち上げる",
+            "引きずる"
+          ],
+          "answer": "引きずる",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q028",
+          "number": 28,
+          "answer_language": "ja",
+          "prompt_en": "Impurities in the metal disrupt the flow of electrons.",
+          "prompt_ja": "金属中の不純物は電子の流れを ( )。",
+          "choices": [
+            "曲げる",
+            "妨げる",
+            "乱す",
+            "促す"
+          ],
+          "answer": "乱す",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q029",
+          "number": 29,
+          "answer_language": "ja",
+          "prompt_en": "The council urged us to reinvestigate the accident.",
+          "prompt_ja": "委員会は私たちに事故の再調査を ( )。",
+          "choices": [
+            "要請した",
+            "把握した",
+            "指示した",
+            "復活した"
+          ],
+          "answer": "要請した",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q030",
+          "number": 30,
+          "answer_language": "ja",
+          "prompt_en": "The customer data are synchronized with the central server every hour.",
+          "prompt_ja": "顧客データは１時間ごとに中央サーバーと ( )。",
+          "choices": [
+            "同期される",
+            "結合される",
+            "通信する",
+            "診断される"
+          ],
+          "answer": "同期される",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q031",
+          "number": 31,
+          "answer_language": "ja",
+          "prompt_en": "It is more dangerous for a child to use a dull knife than a sharp one.",
+          "prompt_ja": "子供にとって、 ( ) ナイフを使うのは、切れるナイフよりも危ない。",
+          "choices": [
+            "重量のある",
+            "尖った",
+            "錆びた",
+            "切れ味の悪い"
+          ],
+          "answer": "切れ味の悪い",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q032",
+          "number": 32,
+          "answer_language": "ja",
+          "prompt_en": "We should be more conscious of environmental problems.",
+          "prompt_ja": "私たちはもっと環境問題を ( ) です。",
+          "choices": [
+            "意識すべき",
+            "解決すべき",
+            "取組むべき",
+            "調査すべき"
+          ],
+          "answer": "意識すべき",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q033",
+          "number": 33,
+          "answer_language": "ja",
+          "prompt_en": "The course of elementary programming seemed dull for the students.",
+          "prompt_ja": "その学生達には、 ( ) プログラミングのコースは退屈そうだった。",
+          "choices": [
+            "中級",
+            "導入",
+            "初級",
+            "応用"
+          ],
+          "answer": "初級",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q034",
+          "number": 34,
+          "answer_language": "ja",
+          "prompt_en": "You must try not to panic to avoid secondary disasters.",
+          "prompt_ja": "( ) 災害を防止するためには、パニックにならないようにしなければならない。",
+          "choices": [
+            "意図しない",
+            "致命的な",
+            "関連する",
+            "二次的な"
+          ],
+          "answer": "二次的な",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q035",
+          "number": 35,
+          "answer_language": "ja",
+          "prompt_en": "Routine maintenance checks are important to keep the machine in good condition.",
+          "prompt_ja": "機械を良い状態に保つには、 ( ) 保守点検が重要だ。",
+          "choices": [
+            "厳しい",
+            "日常の",
+            "主要な",
+            "詳細な"
+          ],
+          "answer": "日常の",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q036",
+          "number": 36,
+          "answer_language": "ja",
+          "prompt_en": "The sum of an interior angle of a polygon and its exterior angle is always 180°.",
+          "prompt_ja": "多角形の一つの内角とその ( ) 角の和は常に180度である。",
+          "choices": [
+            "外",
+            "反対",
+            "周辺",
+            "対称"
+          ],
+          "answer": "外",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q037",
+          "number": 37,
+          "answer_language": "ja",
+          "prompt_en": "Synthetic rubber is produced from petroleum by synthesis.",
+          "prompt_ja": "合成ゴムは石油から ( ) 作られる。",
+          "choices": [
+            "加工して",
+            "合成して",
+            "変形して",
+            "抽出して"
+          ],
+          "answer": "合成して",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q038",
+          "number": 38,
+          "answer_language": "ja",
+          "prompt_en": "The temperature of the blast furnace reaches about 1900 degrees at the bottom.",
+          "prompt_ja": "( ) の温度はその底部で約1900度に達する。",
+          "choices": [
+            "原子炉",
+            "溶鉱炉",
+            "反応炉",
+            "焼却炉"
+          ],
+          "answer": "溶鉱炉",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q039",
+          "number": 39,
+          "answer_language": "ja",
+          "prompt_en": "Never use a beaker with even a single flaw in it.",
+          "prompt_ja": "１カ所でも ( ) の入っているビーカーは使ってはいけません。",
+          "choices": [
+            "異物",
+            "ひび",
+            "気泡",
+            "汚れ"
+          ],
+          "answer": "ひび",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q040",
+          "number": 40,
+          "answer_language": "ja",
+          "prompt_en": "Animal fat is high in cholesterol.",
+          "prompt_ja": "動物性脂肪は ( ) が高い。",
+          "choices": [
+            "カロリー",
+            "中性脂肪",
+            "栄養",
+            "コレステロール"
+          ],
+          "answer": "コレステロール",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q041",
+          "number": 41,
+          "answer_language": "ja",
+          "prompt_en": "A person who has a food allergy develops an allergic reaction to a specific food.",
+          "prompt_ja": "食品 ( ) を持つ人は、特定の食品に対して ( ) 反応を起こす。",
+          "choices": [
+            "ぜんそく",
+            "コレステロール",
+            "アレルギー",
+            "酵素"
+          ],
+          "answer": "アレルギー",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q042",
+          "number": 42,
+          "answer_language": "ja",
+          "prompt_en": "People keep various kinds of animals as their close companions.",
+          "prompt_ja": "人々はさまざまな動物を自分の身近な ( ) として飼っている。",
+          "choices": [
+            "ペット",
+            "家族",
+            "癒し",
+            "仲間"
+          ],
+          "answer": "仲間",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q043",
+          "number": 43,
+          "answer_language": "ja",
+          "prompt_en": "I will do this task regardless of whether I can get a reward or not.",
+          "prompt_ja": "( ) が得られるかどうかに関わらず、私はこの仕事をやります 。",
+          "choices": [
+            "報酬",
+            "権利",
+            "利益",
+            "成果"
+          ],
+          "answer": "報酬",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q044",
+          "number": 44,
+          "answer_language": "ja",
+          "prompt_en": "The students collected donations for charity.",
+          "prompt_ja": "学生たちは ( ) のために寄付金集めを行った。",
+          "choices": [
+            "起業",
+            "奨学金",
+            "仲間",
+            "慈善"
+          ],
+          "answer": "慈善",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q045",
+          "number": 45,
+          "answer_language": "ja",
+          "prompt_en": "The frame of an ordinary building consists of vertical pillars and horizontal beams.",
+          "prompt_ja": "通常の建築物の骨組みは、垂直な柱と ( ) 梁から成る。",
+          "choices": [
+            "交わる",
+            "頑丈な",
+            "水平な",
+            "対をなす"
+          ],
+          "answer": "水平な",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q046",
+          "number": 46,
+          "answer_language": "ja",
+          "prompt_en": "We can always know the accurate time with a radio clock.",
+          "prompt_ja": "私たちは電波時計によって常に ( ) 時間を知ることができる。",
+          "choices": [
+            "正確な",
+            "現在の",
+            "明らかな",
+            "安定した"
+          ],
+          "answer": "正確な",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q047",
+          "number": 47,
+          "answer_language": "ja",
+          "prompt_en": "The charity concert collected an extraordinary amount of donations.",
+          "prompt_ja": "その慈善コンサートでは、 ( ) 金額の寄付金が集まった。",
+          "choices": [
+            "期待外れの",
+            "並外れた",
+            "例年通りの",
+            "予想通りの"
+          ],
+          "answer": "並外れた",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q048",
+          "number": 48,
+          "answer_language": "ja",
+          "prompt_en": "A distinct advantage of fuel cells is that they produce no carbon dioxide.",
+          "prompt_ja": "燃料電池の ( ) 利点は二酸化炭素を出さないことだ。",
+          "choices": [
+            "さらなる",
+            "明らかな",
+            "唯一の",
+            "特徴的な"
+          ],
+          "answer": "明らかな",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q049",
+          "number": 49,
+          "answer_language": "ja",
+          "prompt_en": "Many nations criticize our country's passive attitude to the treaty.",
+          "prompt_ja": "多くの国がこの条約に対する我が国の ( ) 態度を批判している。",
+          "choices": [
+            "批判的な",
+            "無視する",
+            "傲慢な",
+            "消極的な"
+          ],
+          "answer": "消極的な",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        },
+        {
+          "id": "kouki5-q050",
+          "number": 50,
+          "answer_language": "ja",
+          "prompt_en": "He attributes his success to the help of his friends.",
+          "prompt_ja": "彼は自分の成功を友人の援助の ( ) と思っている。",
+          "choices": [
+            "反動だ",
+            "おかげだ",
+            "誘導だ",
+            "励ましだ"
+          ],
+          "answer": "おかげだ",
+          "tags": [
+            "kouki-5",
+            "cset2600",
+            "2001-2050"
+          ]
+        }
+      ]
     }
   ]
 }

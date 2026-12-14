@@ -8,7 +8,7 @@ const state = {
   studyMode: "flash",
   mode: "mixed",
   queue: "all",
-  testFilter: "all",
+  testFilter: "kouki-kimatu",
   testOptions: [],
   current: null,
   direction: "en-ja",
@@ -63,7 +63,7 @@ async function boot() {
   bindEvents();
 
   try {
-    const response = await fetch("data/vocab.json");
+    const response = await fetch("data/vocab.json?v=20261214-1");
     if (!response.ok) {
       throw new Error(`HTTP ${response.status}`);
     }
@@ -849,6 +849,10 @@ function populateTestFilter() {
     els.testFilter.append(optionElement);
   });
 
+  if (!state.testOptions.some((option) => option.id === state.testFilter)) {
+    state.testFilter = "all";
+  }
+  els.testFilter.value = state.testFilter;
   els.testFilter.disabled = state.testOptions.length === 0;
 }
 

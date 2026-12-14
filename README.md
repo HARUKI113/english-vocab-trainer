@@ -1,6 +1,6 @@
 # 英単語テスト
 
-後期中間範囲150問を、暗記カードと4択テストで反復できる静的Webアプリです。
+後期期末の35問を、暗記カードと4択テストで反復できる静的Webアプリです。範囲の選択から後期中間の問題にも切り替えられます。
 
 ## 暗記カード
 
@@ -33,7 +33,7 @@ python3 -m http.server 8000
 https://haruki113.github.io/english-vocab-trainer/
 ```
 
-`kouki-chukan` ブランチにpushすると、`.github/workflows/pages.yml` がGitHub Pagesへ自動デプロイします。
+`kouki-kimatu` ブランチにpushすると、`.github/workflows/pages.yml` がGitHub Pagesへ自動デプロイします。
 初回だけGitHubのリポジトリ設定で `Settings` -> `Pages` -> `Build and deployment` のSourceを `GitHub Actions` にしてください。
 
 公開対象は `index.html`、`app.js`、`styles.css`、`data/vocab.json`、`robots.txt` に限定しています。

@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: ["kouki-chukan"]
+    branches: ["kouki-kimatu"]
   workflow_dispatch:
 
 permissions:

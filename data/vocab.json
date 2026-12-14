@@ -4780,6 +4780,677 @@
           ]
         }
       ]
+    },
+    {
+      "id": "kouki-kimatu",
+      "title": "R8(AZ1)_COSET2600 単語テスト［2101番～2150番］（後期期末）",
+      "questions": [
+        {
+          "id": "kouki-kimatu-q001",
+          "number": 1,
+          "answer_language": "en",
+          "prompt_en": "Many scientists are still ( ) about the result of his experiment.",
+          "prompt_ja": "彼の実験結果には多くの科学者がまだ懐疑的である。",
+          "choices": [
+            "curious",
+            "skeptical",
+            "preliminary",
+            "immortal"
+          ],
+          "answer": "skeptical",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q002",
+          "number": 2,
+          "answer_language": "en",
+          "prompt_en": "The glowing light of candles was ( ) the ceiling and corridor.",
+          "prompt_ja": "輝くろうそくの光が、天井と廊下を照らしていた。",
+          "choices": [
+            "blinking",
+            "illuminating",
+            "qualifying",
+            "withdrawing"
+          ],
+          "answer": "illuminating",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q003",
+          "number": 3,
+          "answer_language": "en",
+          "prompt_en": "I ( ) 10,000 yen in the bank every month.",
+          "prompt_ja": "私は毎月１万円を銀行に預金する。",
+          "choices": [
+            "inhibit",
+            "blink",
+            "deposit",
+            "withdraw"
+          ],
+          "answer": "deposit",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q004",
+          "number": 4,
+          "answer_language": "en",
+          "prompt_en": "A lack of oxygen ( ) the bacteria from multiplying.",
+          "prompt_ja": "酸素の欠乏はそのバクテリアの増殖を抑制する。",
+          "choices": [
+            "inhibits",
+            "weaves",
+            "exhibits",
+            "allocates"
+          ],
+          "answer": "inhibits",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q005",
+          "number": 5,
+          "answer_language": "en",
+          "prompt_en": "It's a lot of fun for me to ( ) baskets out of pieces of bamboo.",
+          "prompt_ja": "私は竹でかごを編むのがとても楽しいです。",
+          "choices": [
+            "allocate",
+            "qualify",
+            "weave",
+            "encode"
+          ],
+          "answer": "weave",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q006",
+          "number": 6,
+          "answer_language": "en",
+          "prompt_en": "The company has decided to ( ) extra research funds to the project.",
+          "prompt_ja": "会社はそのプロジェクトにさらなる研究費を配分することを決定した。",
+          "choices": [
+            "provoke",
+            "bounce",
+            "allocate",
+            "deserve"
+          ],
+          "answer": "allocate",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q007",
+          "number": 7,
+          "answer_language": "en",
+          "prompt_en": "You need your parents' permission to ( ) in volunteer activities.",
+          "prompt_ja": "ボランティア活動に参加するには両親の許可が必要です。",
+          "choices": [
+            "weave",
+            "allocate",
+            "engage",
+            "bounce"
+          ],
+          "answer": "engage",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q008",
+          "number": 8,
+          "answer_language": "en",
+          "prompt_en": "The firefighter who died in the line of his duty ( ) to be called a hero.",
+          "prompt_ja": "その殉職した消防士は英雄と呼ばれるにふさわしい。",
+          "choices": [
+            "engage",
+            "delight",
+            "provoke",
+            "deserve"
+          ],
+          "answer": "deserve",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q009",
+          "number": 9,
+          "answer_language": "en",
+          "prompt_en": "The employees were ( ) with the success of the negotiation.",
+          "prompt_ja": "従業員たちはその交渉がうまくいったことに喜んだ。",
+          "choices": [
+            "provoked",
+            "deserved",
+            "inhibited",
+            "delighted"
+          ],
+          "answer": "delighted",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q010",
+          "number": 10,
+          "answer_language": "en",
+          "prompt_en": "His sense of ( ) didn't allow him to sit by and watch the man's rude behavior.",
+          "prompt_ja": "彼の正義感は、その男の無礼な振舞いを黙って見ていることを許さなかった。",
+          "choices": [
+            "constitution",
+            "libety",
+            "obstacle",
+            "justice"
+          ],
+          "answer": "justice",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q011",
+          "number": 11,
+          "answer_language": "en",
+          "prompt_en": "Bats avoid ( ) by using sound echoes.",
+          "prompt_ja": "コウモリは音の反響を利用して障害物を避ける。",
+          "choices": [
+            "constitutions",
+            "obstacles",
+            "bulk",
+            "momentum"
+          ],
+          "answer": "obstacles",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q012",
+          "number": 12,
+          "answer_language": "en",
+          "prompt_en": "An object's ( ) is the product of its mass and velocity.",
+          "prompt_ja": "物体の運動量とは、その質量と速度の積である。",
+          "choices": [
+            "bulk",
+            "inertia",
+            "momentum",
+            "breakthrough"
+          ],
+          "answer": "momentum",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q013",
+          "number": 13,
+          "answer_language": "en",
+          "prompt_en": "Ships carry the great ( ) of international trade.",
+          "prompt_ja": "国際貿易の大部分は船が運んでいる。",
+          "choices": [
+            "geography",
+            "geology",
+            "bulk",
+            "phrase"
+          ],
+          "answer": "bulk",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q014",
+          "number": 14,
+          "answer_language": "en",
+          "prompt_en": "It is sometimes necessary to reach a ( ).",
+          "prompt_ja": "妥協することも時には必要だ。",
+          "choices": [
+            "constitution",
+            "archeology",
+            "phrase",
+            "compromise"
+          ],
+          "answer": "compromise",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q015",
+          "number": 15,
+          "answer_language": "en",
+          "prompt_en": "In ( ), we learn about the history of the earth itself.",
+          "prompt_ja": "地質学では、地球そのものの歴史を学びます。",
+          "choices": [
+            "geometry",
+            "geology",
+            "archaeology",
+            "geography"
+          ],
+          "answer": "geology",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q016",
+          "number": 16,
+          "answer_language": "en",
+          "prompt_en": "( ) was originally developed for the purpose of measuring the land.",
+          "prompt_ja": "幾何学はもともと土地を測量することを目的として発達した。",
+          "choices": [
+            "archaeology",
+            "geography",
+            "geology",
+            "geometry"
+          ],
+          "answer": "geometry",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q017",
+          "number": 17,
+          "answer_language": "en",
+          "prompt_en": "Death is ( ) for all living things.",
+          "prompt_ja": "すべての生き物にとって死は避けられないものである。",
+          "choices": [
+            "inevitable",
+            "reluctant",
+            "aerial",
+            "optimistic"
+          ],
+          "answer": "inevitable",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q018",
+          "number": 18,
+          "answer_language": "en",
+          "prompt_en": "There are two kinds of ( ) waves, called P-waves and S-waves.",
+          "prompt_ja": "地震の波には２種類あり、P波とS波と呼ばれる。",
+          "choices": [
+            "crude",
+            "adequate",
+            "flexible",
+            "seismic"
+          ],
+          "answer": "seismic",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q019",
+          "number": 19,
+          "answer_language": "en",
+          "prompt_en": "Fiber cable is strong and ( ).",
+          "prompt_ja": "ファイバーケーブルは強くて柔軟だ。",
+          "choices": [
+            "flexible",
+            "adequate",
+            "universal",
+            "abscure"
+          ],
+          "answer": "flexible",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q020",
+          "number": 20,
+          "answer_language": "en",
+          "prompt_en": "There is no ( ) solution for this problem.",
+          "prompt_ja": "この問題に対する普遍的な解放は存在しない。",
+          "choices": [
+            "crude",
+            "universal",
+            "flexible",
+            "adequate"
+          ],
+          "answer": "universal",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q021",
+          "number": 21,
+          "answer_language": "en",
+          "prompt_en": "An important characteristic of being a scientist is having a  ( ) interest in science.",
+          "prompt_ja": "科学者になるための重要な特質は、科学に対する純粋な興味を持っていることだ。",
+          "choices": [
+            "reform",
+            "genuine",
+            "refine",
+            "crude"
+          ],
+          "answer": "genuine",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q022",
+          "number": 22,
+          "answer_language": "en",
+          "prompt_en": "The X-ray image was so ( ) that the doctor couldn't make a diagnosis.",
+          "prompt_ja": "そのX線画像は不明瞭だったので、医師は診断ができなかった。",
+          "choices": [
+            "obscure",
+            "crude",
+            "anxious",
+            "optimistic"
+          ],
+          "answer": "obscure",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q023",
+          "number": 23,
+          "answer_language": "en",
+          "prompt_en": "Crude oil is ( ) into various oil products.",
+          "prompt_ja": "原油は精製されてさまざまな石油製品になる。",
+          "choices": [
+            "refined",
+            "shed",
+            "reformed",
+            "rushed"
+          ],
+          "answer": "refined",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q024",
+          "number": 24,
+          "answer_language": "en",
+          "prompt_en": "Every object ( ) the law of universal gravitation.",
+          "prompt_ja": "すべての物体は万有引力の法則に従う。",
+          "choices": [
+            "refines",
+            "obeys",
+            "rushes",
+            "reforms"
+          ],
+          "answer": "obeys",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q025",
+          "number": 25,
+          "answer_language": "en",
+          "prompt_en": "She ( ) tears of joy when she knew her husband was alive.",
+          "prompt_ja": "彼女は夫が生きていることを知って喜びの涙を流した。",
+          "choices": [
+            "dedicated",
+            "shed",
+            "sucked",
+            "disappointed"
+          ],
+          "answer": "shed",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q026",
+          "number": 26,
+          "answer_language": "ja",
+          "prompt_en": "Mars was glowing red in the dark night sky.",
+          "prompt_ja": "火星が暗い夜空に赤く ( )。",
+          "choices": [
+            "光っていた",
+            "染まった",
+            "変化した",
+            "見えていた"
+          ],
+          "answer": "光っていた",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q027",
+          "number": 27,
+          "answer_language": "ja",
+          "prompt_en": "When you see the warning lamp blink, stop the machine immediately.",
+          "prompt_ja": "警告灯が ( ) のを見たらすぐに機械を停止させなさい。",
+          "choices": [
+            "点灯する",
+            "点滅する",
+            "消灯する",
+            "開く"
+          ],
+          "answer": "点滅する",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q028",
+          "number": 28,
+          "answer_language": "ja",
+          "prompt_en": "The chief engineer decided to withdraw from the project.",
+          "prompt_ja": "主任技師はそのプロジェクトから ( ) ことを決めた。",
+          "choices": [
+            "削除する",
+            "阻止する",
+            "変更する",
+            "撤退する"
+          ],
+          "answer": "撤退する",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q029",
+          "number": 29,
+          "answer_language": "ja",
+          "prompt_en": "He was qualified as an aircraft mechanic.",
+          "prompt_ja": "彼は航空整備士の ( ) 。",
+          "choices": [
+            "資格を得た",
+            "試験を受けた",
+            "許可を得た",
+            "昇格した"
+          ],
+          "answer": "資格を得た",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q030",
+          "number": 30,
+          "answer_language": "ja",
+          "prompt_en": "An AD converter encodes an analog waveform into binary data.",
+          "prompt_ja": "ADコンバータはアナログ波形を二値データとして ( )。",
+          "choices": [
+            "変換する",
+            "削除する",
+            "符号化する",
+            "表現する"
+          ],
+          "answer": "符号化する",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q031",
+          "number": 31,
+          "answer_language": "ja",
+          "prompt_en": "When sound waves bounce off an object, we hear them as an echo.",
+          "prompt_ja": "音波が物体に当たって ( ) と、それがこだまとして聞こえる。",
+          "choices": [
+            "変化する",
+            "表現する",
+            "はね返る",
+            "消去する"
+          ],
+          "answer": "はね返る",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q032",
+          "number": 32,
+          "answer_language": "ja",
+          "prompt_en": "We tried to negotiate for a pay raise, but the negotiations failed.",
+          "prompt_ja": "私たちは賃上げの ( ) をしようとしたが失敗した。",
+          "choices": [
+            "命令",
+            "決定",
+            "交渉",
+            "要求"
+          ],
+          "answer": "交渉",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q033",
+          "number": 33,
+          "answer_language": "ja",
+          "prompt_en": "Asthma attack is provoked by an allergy.",
+          "prompt_ja": "ぜんそくの発作はアレルギー反応によって ( )。",
+          "choices": [
+            "誘発される",
+            "表面化する",
+            "あきらかとなる",
+            "変換される"
+          ],
+          "answer": "誘発される",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q034",
+          "number": 34,
+          "answer_language": "ja",
+          "prompt_en": "The cruel war was the fight for liberty of the people in the colony.",
+          "prompt_ja": "その悲惨な戦争は、植民地の人々が ( ) を求めるための戦いだった。",
+          "choices": [
+            "解放",
+            "闘争",
+            "自由",
+            "論争"
+          ],
+          "answer": "自由",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        },
+        {
+          "id": "kouki-kimatu-q035",
+          "number": 35,
+          "answer_language": "ja",
+          "prompt_en": "Our constitution guarantees the right to pursue liberty.",
+          "prompt_ja": "我が国の ( ) は自由を追求する権利を保障している。",
+          "choices": [
+            "国民",
+            "法律",
+            "国会",
+            "憲法"
+          ],
+          "answer": "憲法",
+          "tags": [
+            "kouki-kimatu",
+            "cset2600",
+            "2101-2150"
+          ]
+        }
+      ]
     }
   ]
 }
